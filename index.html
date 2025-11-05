@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://c.webfontfree.com/c.js?f=SitkaSmall" type="text/javascript"></script>
+    <title>Roomus | Find your place. Find your people.</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <img class="logo" src="img/logo.png" alt="Roomus logo">
+        <div class="titleContainer">
+            <h1 class="title title-outline">Roomus</h1>
+            <h3 class="titletext">Find your place. Find your people.</h3>
+        </div>
+        <button class="beta">Join Beta</button>
+    </header>
+
+    <section class="main">
+        <img class="mainImage" src="img/main.jpg" alt="Students in shared apartment">
+        <div class="textContainer">
+            <h2 class="mainTitle">By students, for students.</h2>
+            <p class="mainText">
+                Roomus is the smarter way to find your next home and the people who make it feel like one. <br>
+                Whether you’re searching for a cozy room or the perfect roommate, <br>
+                Roomus connects you with real students and real spaces that match your lifestyle. <br>
+            </p>
+            <p class="mainText mainEnd">Your next chapter starts here — join Roomus today.</p>
+            <button class="getStarted">Get Started</button>
+        </div>
+    </section>
+
+    <section class="info">
+
+        <h2 class="infoHeader newinfo">How It Works</h2>
+        <div class="infoGroup">
+            <div class="infoBox">
+                <h3 class="infoTitle">Create Your Profile</h3>
+                <p class="infoText">Tell us who you are, what you study, and how you like to live — so we can connect you with compatible roommates.</p>
+            </div>
+            <div class="infoBox">
+                <h3 class="infoTitle">Discover Rooms</h3>
+                <p class="infoText">Browse verified listings from students and landlords near your university. Filter by budget, location, and preferences.</p>
+            </div>
+            <div class="infoBox">
+                <h3 class="infoTitle">Connect & Match</h3>
+                <p class="infoText">Chat with potential roommates directly through Roomus, and find your ideal living situation with confidence.</p>
+            </div>
+        </div>
+
+        <h2 class="infoHeader">Why Roomus?</h2>
+        <div class="infoGroup">
+            <div class="infoBox">
+                <h3 class="infoTitle">Built for Students</h3>
+                <p class="infoText">Roomus is designed around the student experience — simple, social, and secure.</p>
+            </div>
+            <div class="infoBox">
+                <h3 class="infoTitle">Safety First</h3>
+                <p class="infoText">We verify listings and users, helping you avoid scams and unreliable roommates.</p>
+            </div>
+            <div class="infoBox">
+                <h3 class="infoTitle">Community Focused</h3>
+                <p class="infoText">Find people who share your values and interests — because the right roommates make all the difference.</p>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="sneakPeak">
+        <div class="sneakContent">
+            <div class="sneakTextContainer">
+                <h4 class="sneakTitle">Sneak Peek</h4>
+                <p class="sneakText">
+                    Take a glimpse at what’s coming soon — an all-in-one student housing app designed for connection, comfort, and community.
+                </p>
+            </div>
+
+            <div class="slideshow" id="slideshow">
+                <div class="slideFrame">
+                    <div class="slides fade">
+                        <img src="Screenshots/messages.png" alt="Roomus messaging preview">
+                    </div>
+                    <div class="slides fade">
+                        <img src="Screenshots/profile1.png" alt="Roomus profile preview 1">
+                    </div>
+                    <div class="slides fade">
+                        <img src="Screenshots/profile2.png" alt="Roomus profile preview 2">
+                    </div>
+                    <div class="slides fade">
+                        <img src="Screenshots/rooms.png" alt="Roomus room listings preview">
+                    </div>
+                </div>
+
+                <div class="dots">
+                    <span class="dot" onclick="currentSlide(1)"></span>
+                    <span class="dot" onclick="currentSlide(2)"></span>
+                    <span class="dot" onclick="currentSlide(3)"></span>
+                    <span class="dot" onclick="currentSlide(4)"></span>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="infoHeader newinfo">What’s Next</h2>
+        <section class="infoGroup">
+            <div class="infoBox">
+                <h3 class="infoTitle">Beta Launch</h3>
+                <p class="infoText">Be among the first to test Roomus and help shape the future of student housing.</p>
+            </div>
+            <div class="infoBox">
+                <h3 class="infoTitle">Feature Rollout</h3>
+                <p class="infoText">From smart roommate matching to verified listings — new tools are on the way.</p>
+            </div>
+            <div class="infoBox">
+                <h3 class="infoTitle">Join the Community</h3>
+                <p class="infoText">Stay in the loop as we grow and bring students together across the Netherlands and beyond.</p>
+            </div>
+        </section>
+        
+        <section class="form">
+            <p class="kicker">Join the Movement</p>
+            <h2 class="formTitle">Be the first to try Roomus</h2>
+            <form class="contactForm">
+                <input type="text" name="company" tabindex="-1" autocomplete="off" style="display:none" required>
+                <div class="formGrid cols-2">
+                    <label class="formField">
+                        <span>Name</span>
+                        <input type="text" name="name" required placeholder="Your name">
+                    </label>
+                    <label class="formField">
+                        <span>Email</span>
+                        <input type="email" name="email" required placeholder="you@university.edu">
+                    </label>
+                </div>
+                <label class="formField">
+                    <span>Message</span>
+                    <textarea name="message" rows="5" required placeholder="Tell us what you’d love to see in Roomus"></textarea>
+                </label>
+                <div class="contactAction">
+                    <button class="submit" type="submit">Submit</button>
+                </div>
+            </form>
+        </section>
+
+    </section>
+
+    <footer>
+        <h3 class="footerTitle">Roomus</h3>
+        <p class="footerText">© 2025 Roomus. All rights reserved.</p>
+    </footer>
+</body>
+</html>
